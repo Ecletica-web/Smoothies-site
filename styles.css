@@ -44,12 +44,13 @@ body {
     padding: 1rem 0;
 }
 
-.logo a {
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: var(--primary-color);
-    text-decoration: none;
-}
+    .logo a {
+        font-size: 1.3rem;
+    }
+    
+    .nav-wrapper {
+        padding: 0.75rem 0;
+    }
 
 .nav-menu {
     display: flex;
@@ -208,6 +209,135 @@ body {
     z-index: 1;
 }
 
+.truck-illustration-wrapper {
+    margin: 2rem auto 3rem;
+    max-width: 500px;
+    text-align: center;
+}
+
+.truck-illustration-main {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    filter: drop-shadow(0 10px 25px rgba(0,0,0,0.2));
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 768px) {
+    .truck-illustration-wrapper {
+        max-width: 350px;
+        margin: 1.5rem auto 2rem;
+    }
+    
+    .truck-content p {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+    
+    .hero-decorations .decoration {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .loyalty-decorations .decoration {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .menu-intro {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+    
+    .hero-image img {
+        max-width: 100%;
+        padding: 0 1rem;
+    }
+    
+    .loyalty-content h2 {
+        font-size: 2rem;
+    }
+    
+    .loyalty-content p {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo a {
+        font-size: 1.2rem;
+    }
+    
+    .truck-illustration-wrapper {
+        max-width: 280px;
+        margin: 1rem auto 1.5rem;
+    }
+    
+    .truck-content p {
+        font-size: 1rem;
+        padding: 0;
+    }
+    
+    .hero-decorations .decoration {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .loyalty-decorations .decoration {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .menu-intro {
+        font-size: 1rem;
+    }
+    
+    .loyalty-content h2 {
+        font-size: 1.75rem;
+    }
+    
+    .loyalty-content p {
+        font-size: 1rem;
+    }
+    
+    .nav-wrapper {
+        padding: 0.5rem 0;
+    }
+    
+    .hamburger span {
+        width: 22px;
+        height: 2.5px;
+    }
+}
+
 .loyalty-content {
     position: relative;
     z-index: 1;
@@ -256,15 +386,19 @@ body {
     color: var(--white);
     text-decoration: none;
     border-radius: 50px;
-    font-weight: 600;
+    font-weight: 700;
     transition: all 0.3s;
     animation: fadeInUp 1.2s;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
 }
 
 .btn-primary:hover {
     background: #ff5252;
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 107, 107, 0.5);
 }
 
 .btn-link {
@@ -289,6 +423,8 @@ body {
     font-size: 2.5rem;
     margin-bottom: 3rem;
     color: var(--dark-color);
+    font-weight: 800;
+    letter-spacing: -0.5px;
 }
 
 .menu-grid {
@@ -299,15 +435,17 @@ body {
 
 .menu-item {
     background: var(--white);
-    border-radius: 15px;
+    border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     transition: transform 0.3s, box-shadow 0.3s;
+    border: 3px solid transparent;
 }
 
 .menu-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    border-color: var(--primary-color);
 }
 
 .menu-item-image {
@@ -329,15 +467,28 @@ body {
 }
 
 .menu-item h3 {
-    padding: 1.5rem 1.5rem 0.5rem;
+    padding: 1.5rem 1.5rem 1rem;
     color: var(--dark-color);
     font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
 }
 
 .menu-item p {
     padding: 0 1.5rem 1.5rem;
     color: #666;
     font-size: 0.95rem;
+}
+
+.menu-intro {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 3rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 500;
 }
 
 /* Loyalty Section */
@@ -618,6 +769,10 @@ body {
         margin-top: 0;
     }
 
+    .hero {
+        padding: 3rem 1rem 4rem;
+    }
+
     .hero h1 {
         font-size: 2.5rem;
     }
@@ -641,23 +796,285 @@ body {
     .newsletter-form {
         max-width: 100%;
     }
+    
+    .menu-section,
+    .loyalty-section,
+    .truck-section,
+    .about-preview {
+        padding: 3rem 0;
+    }
+    
+    .menu-item {
+        margin-bottom: 1.5rem;
+    }
+    
+    .menu-item h3 {
+        font-size: 1.3rem;
+        padding: 1.25rem 1.25rem 0.75rem;
+    }
+    
+    .menu-item p {
+        font-size: 0.9rem;
+        padding: 0 1.25rem 1.25rem;
+    }
+    
+    .about-preview-content {
+        padding: 0 1rem;
+    }
+    
+    .about-preview-content h2 {
+        font-size: 2rem;
+    }
+    
+    .about-preview-content p {
+        font-size: 1.1rem;
+    }
+    
+    .founder-image img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .founders-union {
+        padding: 2rem 1.5rem;
+        margin: 3rem auto 0;
+    }
+    
+    .founders-union h3 {
+        font-size: 1.75rem;
+    }
+    
+    .founders-union p {
+        font-size: 1rem;
+    }
+    
+    .careers-benefits {
+        padding: 2rem 1.5rem;
+    }
+    
+    .careers-benefits h3 {
+        font-size: 1.75rem;
+    }
+    
+    .career-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .career-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .qa-item {
+        padding: 1.5rem;
+    }
+    
+    .qa-item h3 {
+        font-size: 1.2rem;
+    }
+    
+    .catering-hero,
+    .menu-hero,
+    .story-hero {
+        padding: 3rem 1.5rem;
+    }
+    
+    .catering-features,
+    .catering-form-section,
+    .qa-section,
+    .menu-categories {
+        padding: 3rem 0;
+    }
+    
+    .catering-form {
+        padding: 2rem 1.5rem;
+    }
+    
+    .form-group label {
+        font-size: 0.95rem;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        font-size: 1rem;
+        padding: 0.875rem;
+    }
+    
+    .btn-primary {
+        padding: 0.875rem 2rem;
+        font-size: 1rem;
+    }
 }
 
 @media (max-width: 480px) {
     .hero {
-        padding: 4rem 1rem 6rem;
+        padding: 2.5rem 0.75rem 3.5rem;
     }
 
     .hero h1 {
         font-size: 2rem;
+        line-height: 1.2;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+        padding: 0 0.5rem;
     }
 
     .hero-image svg {
         max-width: 280px;
     }
+    
+    .hero-image img {
+        max-width: 100%;
+        padding: 0 0.5rem;
+    }
 
     .section-title {
-        font-size: 2rem;
+        font-size: 1.75rem;
+        padding: 0 0.5rem;
+    }
+    
+    .menu-section,
+    .loyalty-section,
+    .truck-section,
+    .about-preview {
+        padding: 2.5rem 0;
+    }
+    
+    .menu-item h3 {
+        font-size: 1.2rem;
+        padding: 1rem 1rem 0.5rem;
+    }
+    
+    .menu-item p {
+        font-size: 0.85rem;
+        padding: 0 1rem 1rem;
+    }
+    
+    .about-preview-content h2 {
+        font-size: 1.75rem;
+    }
+    
+    .about-preview-content p {
+        font-size: 1rem;
+    }
+    
+    .founders-union {
+        padding: 1.5rem 1rem;
+        margin: 2rem auto 0;
+    }
+    
+    .founders-union h3 {
+        font-size: 1.5rem;
+    }
+    
+    .founders-union p {
+        font-size: 0.95rem;
+    }
+    
+    .founder-content h3 {
+        font-size: 1.75rem;
+    }
+    
+    .founder-tagline {
+        font-size: 1.1rem;
+    }
+    
+    .founder-content p {
+        font-size: 0.95rem;
+    }
+    
+    .careers-benefits {
+        padding: 1.5rem 1rem;
+    }
+    
+    .careers-benefits h3 {
+        font-size: 1.5rem;
+    }
+    
+    .career-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .career-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .career-card > p {
+        font-size: 0.95rem;
+    }
+    
+    .qa-item {
+        padding: 1.25rem;
+    }
+    
+    .qa-item h3 {
+        font-size: 1.1rem;
+    }
+    
+    .qa-item p {
+        font-size: 0.9rem;
+    }
+    
+    .catering-hero h1,
+    .menu-hero h1,
+    .story-hero h1 {
+        font-size: 1.75rem;
+    }
+    
+    .catering-subtitle,
+    .story-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .catering-description,
+    .menu-hero p {
+        font-size: 1rem;
+    }
+    
+    .catering-form {
+        padding: 1.5rem 1rem;
+    }
+    
+    .form-group label {
+        font-size: 0.9rem;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        font-size: 0.95rem;
+        padding: 0.75rem;
+    }
+    
+    .btn-primary {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.95rem;
+        width: 100%;
+    }
+    
+    .tab-btn {
+        padding: 0.875rem 1.5rem;
+        font-size: 1rem;
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .category-tabs {
+        gap: 0.75rem;
+    }
+    
+    .footer-content {
+        gap: 1.5rem;
+    }
+    
+    .footer-section h4 {
+        font-size: 1.1rem;
+    }
+    
+    .footer-section ul li {
+        font-size: 0.9rem;
     }
 }
 
@@ -1110,25 +1527,35 @@ body {
 .culture-card {
     background: var(--white);
     padding: 2.5rem;
-    border-radius: 15px;
+    border-radius: 20px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
 }
 
 .culture-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.culture-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    display: block;
+    line-height: 1;
 }
 
 .culture-card h3 {
     font-size: 1.5rem;
     color: var(--primary-color);
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
 }
 
 .culture-card p {
     color: #666;
-    line-height: 1.8;
+    line-height: 1.6;
+    font-size: 1rem;
 }
 
 .mission-section {
@@ -1136,46 +1563,60 @@ body {
     background: var(--white);
 }
 
-.mission-content,
-.values-content {
+.mission-content {
     max-width: 800px;
-    margin: 0 auto 3rem;
+    margin: 0 auto 4rem;
     text-align: center;
 }
 
-.mission-content h2,
-.values-content h2 {
-    font-size: 2.5rem;
+.mission-content h2 {
+    font-size: 3rem;
     color: var(--dark-color);
     margin-bottom: 1.5rem;
+    font-weight: 800;
 }
 
 .mission-content p {
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     color: #666;
-    line-height: 1.8;
+    line-height: 1.6;
+    font-weight: 500;
 }
 
-.values-list {
-    list-style: none;
-    text-align: left;
-    max-width: 600px;
+.values-visual {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 900px;
     margin: 0 auto;
 }
 
-.values-list li {
-    padding: 1rem;
-    margin-bottom: 0.5rem;
+.value-item {
+    text-align: center;
+    padding: 2rem 1rem;
     background: var(--light-color);
-    border-radius: 8px;
-    color: #666;
-    line-height: 1.8;
+    border-radius: 20px;
+    transition: transform 0.3s, background 0.3s;
 }
 
-.values-list strong {
-    color: var(--primary-color);
+.value-item:hover {
+    transform: translateY(-5px);
+    background: var(--white);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.value-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
     display: block;
-    margin-bottom: 0.3rem;
+    line-height: 1;
+}
+
+.value-item h3 {
+    font-size: 1.2rem;
+    color: var(--dark-color);
+    font-weight: 600;
+    margin: 0;
 }
 
 .impact-section {
@@ -1192,24 +1633,35 @@ body {
 .impact-card {
     background: var(--white);
     padding: 2.5rem;
-    border-radius: 15px;
+    border-radius: 20px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    transition: transform 0.3s;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
 }
 
 .impact-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.impact-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    display: block;
+    line-height: 1;
 }
 
 .impact-card h3 {
     font-size: 1.5rem;
     color: var(--primary-color);
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
 }
 
 .impact-card p {
     color: #666;
-    line-height: 1.8;
+    line-height: 1.6;
+    font-size: 1rem;
 }
 
 .careers-section {
@@ -1339,7 +1791,61 @@ body {
         grid-template-columns: 1fr;
     }
 
+    .culture-icon,
+    .impact-icon {
+        font-size: 2.5rem;
+    }
+
+    .mission-content h2 {
+        font-size: 2.5rem;
+    }
+
+    .mission-content p {
+        font-size: 1.3rem;
+    }
+
+    .values-visual {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .value-icon {
+        font-size: 2.5rem;
+    }
+
     .benefits-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .culture-icon,
+    .impact-icon {
+        font-size: 2rem;
+    }
+
+    .mission-content h2 {
+        font-size: 2rem;
+    }
+
+    .mission-content p {
+        font-size: 1.2rem;
+    }
+
+    .values-visual {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .value-icon {
+        font-size: 2rem;
+    }
+
+    .value-item {
+        padding: 1.5rem 0.75rem;
+    }
+
+    .value-item h3 {
+        font-size: 1rem;
     }
 }
