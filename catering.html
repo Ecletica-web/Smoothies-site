@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catering - Smoothie Truck</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">Smoothie Truck</a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="catering.html">Catering</a></li>
+                    <li><a href="index.html#loyalty">Loyalty</a></li>
+                    <li><a href="index.html#locations">Locations</a></li>
+                    <li class="dropdown">
+                        <a href="about.html">About <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="about.html#culture">Culture</a></li>
+                            <li><a href="about.html#impact">Impact</a></li>
+                            <li><a href="about.html#careers">Careers</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="catering-hero">
+        <div class="container">
+            <h1>Let Our Smoothies Be Part of Your Event!</h1>
+            <p class="catering-subtitle">Are you organizing an event or festival?</p>
+            <p class="catering-subtitle">Choose our catering service.</p>
+            <p class="catering-description">Whether you're planning a private event, office lunch, or corporate meeting, our smoothies are the perfect option to add a fresh, delicious, and super cool touch to your event.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="catering-features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Flexible</h3>
+                    <p>Take a look at our menu: choose the perfect smoothie or write us your wish list. If you can't find the offer that suits you best, don't worry: fill out the form with your request and we'll help you!</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Ready to Serve</h3>
+                    <p>Our smoothies are the fresh, healthy, and delicious alternative, ideal for any type of event.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Fast</h3>
+                    <p>Send us your request and we'll respond with a quote within 48 hours.</p>
+                </div>
+            </div>
+            <div class="catering-cta">
+                <a href="menu.html" class="btn-primary">Discover Our Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Request Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <h2 class="section-title">Request a Quote</h2>
+            <p class="quote-subtitle">Fill out the form or write directly to catering@smoothietruck.com</p>
+            <form class="catering-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="eventDate">Event Date</label>
+                    <input type="date" id="eventDate" name="eventDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="eventAddress">Event Address</label>
+                    <input type="text" id="eventAddress" name="eventAddress" required>
+                </div>
+                <div class="form-group">
+                    <label for="pickupTime">Pickup Time</label>
+                    <input type="time" id="pickupTime" name="pickupTime" required>
+                </div>
+                <div class="form-group">
+                    <label>Would you like to have someone from our team at the event?</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="team" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="team" value="no" required>
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="request">Write your request here</label>
+                    <textarea id="request" name="request" rows="5" placeholder="Tell us about your event and smoothie preferences..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" required>
+                        <span>I have read, understood and accept the <a href="#">privacy policy</a> of Smoothie Truck.</span>
+                    </label>
+                </div>
+                <button type="submit" class="btn-primary">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Q&A Section -->
+    <section class="qa-section">
+        <div class="container">
+            <h2 class="section-title">Q&A</h2>
+            <div class="qa-list">
+                <div class="qa-item">
+                    <h3>Where do you offer catering services?</h3>
+                    <p>Our catering service is currently available at festivals and events across the country. We can bring our food truck to your location!</p>
+                </div>
+                <div class="qa-item">
+                    <h3>How can I make a request?</h3>
+                    <p>You can make a catering request by filling out the form on our website, specifying all the details. Our team will respond within 48 hours (excluding holidays and weekends), confirming the request and sending the final quote and invoice. To ensure good service organization, it's important to receive the request 5 to 10 days before the event date.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>What can I order with the catering service?</h3>
+                    <p>We have several options. You can choose to order one of our packages, which include a mix of smoothies, or you can customize your order. In addition to smoothies, you can also choose snacks and desserts. Cups, straws, and napkins are always included.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>Are straws, cups, and napkins included?</h3>
+                    <p>Yes, straws, cups, and napkins are always provided by us.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>How far in advance do I need to make a request?</h3>
+                    <p>To ensure good service organization, it's important to receive the request 5 to 10 days before the event date. For requests with closer deadlines, we recommend sending an email directly to catering@smoothietruck.com</p>
+                </div>
+                <div class="qa-item">
+                    <h3>When is the service confirmed and accepted, how long after the request is made?</h3>
+                    <p>Once the catering request is sent, our team will review it and respond within 48 hours (excluding weekends and holidays) with all the details to finalize the request.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>When is the catering service available?</h3>
+                    <p>The catering service is available for all events that take place Monday through Sunday (excluding holidays). Requests will be reviewed and organized within 48 hours (excluding weekends and holidays).</p>
+                </div>
+                <div class="qa-item">
+                    <h3>Is there a minimum number of smoothies that can be ordered with the custom option?</h3>
+                    <p>To proceed with the request, we require a minimum order of $195 total.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>How do I get my order?</h3>
+                    <p>You can pick up your order directly from our food truck at the event location. We'll bring the truck to your event and you can collect your smoothies at the specified time.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>Is it possible to have a Smoothie Truck team present at the event?</h3>
+                    <p>Yes, our team is available for on-site service, but there is an additional cost. Just indicate it when filling out the request form, and in the confirmation email we'll send the quote attached.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>What types of payments are accepted?</h3>
+                    <p>Payment should be made by bank transfer after receiving the invoice.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>What are the payment terms?</h3>
+                    <p>Payment is required from the moment the order is confirmed, up to 48 hours before the event.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Our Locations</h4>
+                    <p>Find us at festivals and events across the country</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="menu.html">All Smoothies</a></li>
+                        <li><a href="catering.html">Catering</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="about.html#culture">Culture</a></li>
+                        <li><a href="about.html#impact">Impact</a></li>
+                        <li><a href="about.html#careers">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>squad@smoothietruck.com</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email" required>
+                    <label class="checkbox-label">
+                        <input type="checkbox" required>
+                        <span>I consent to information about personal data processing.</span>
+                    </label>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024, <strong>Smoothie Truck.</strong> All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Catering form submission
+        const cateringForm = document.querySelector('.catering-form');
+        if (cateringForm) {
+            cateringForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your request! We will contact you within 48 hours.');
+                cateringForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>

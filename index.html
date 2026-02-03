@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smoothie Truck - Fresh Smoothies at Festivals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">Smoothie Truck</a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="catering.html">Catering</a></li>
+                    <li><a href="#loyalty">Loyalty</a></li>
+                    <li><a href="#locations">Locations</a></li>
+                    <li class="dropdown">
+                        <a href="about.html">About <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="about.html#culture">Culture</a></li>
+                            <li><a href="about.html#impact">Impact</a></li>
+                            <li><a href="about.html#careers">Careers</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-decorations">
+            <svg class="decoration decoration-1" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <!-- Food Truck -->
+                <rect x="30" y="100" width="140" height="60" rx="5" fill="rgba(255,255,255,0.2)"/>
+                <rect x="40" y="110" width="120" height="50" rx="3" fill="rgba(255,255,255,0.15)"/>
+                <rect x="50" y="120" width="30" height="30" rx="2" fill="rgba(78,205,196,0.3)"/>
+                <rect x="90" y="120" width="30" height="30" rx="2" fill="rgba(255,107,107,0.3)"/>
+                <circle cx="60" cy="160" r="8" fill="rgba(255,255,255,0.2)"/>
+                <circle cx="140" cy="160" r="8" fill="rgba(255,255,255,0.2)"/>
+            </svg>
+            <svg class="decoration decoration-2" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+                <!-- Festival Sign -->
+                <rect x="20" y="30" width="110" height="80" rx="5" fill="rgba(255,255,255,0.2)"/>
+                <text x="75" y="70" font-family="Arial" font-size="20" fill="rgba(255,255,255,0.8)" text-anchor="middle" font-weight="bold">FESTIVAL</text>
+                <line x1="30" y1="50" x2="120" y2="50" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                <line x1="30" y1="90" x2="120" y2="90" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            </svg>
+            <svg class="decoration decoration-3" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <!-- Stage -->
+                <rect x="20" y="100" width="140" height="20" rx="3" fill="rgba(255,255,255,0.2)"/>
+                <rect x="30" y="80" width="120" height="20" rx="2" fill="rgba(255,255,255,0.15)"/>
+                <circle cx="50" cy="90" r="5" fill="rgba(78,205,196,0.4)"/>
+                <circle cx="90" cy="90" r="5" fill="rgba(255,107,107,0.4)"/>
+                <circle cx="130" cy="90" r="5" fill="rgba(255,215,0,0.4)"/>
+            </svg>
+            <svg class="decoration decoration-7" viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+                <!-- Balloon -->
+                <ellipse cx="50" cy="80" rx="25" ry="35" fill="rgba(255,255,255,0.25)"/>
+                <line x1="50" y1="115" x2="50" y2="150" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            </svg>
+            <svg class="decoration decoration-8" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <!-- Confetti -->
+                <circle cx="30" cy="30" r="8" fill="rgba(255,255,255,0.3)"/>
+                <rect x="60" y="20" width="12" height="12" rx="2" fill="rgba(78,205,196,0.4)" transform="rotate(45 66 26)"/>
+                <circle cx="90" cy="40" r="6" fill="rgba(255,107,107,0.4)"/>
+                <rect x="20" y="70" width="10" height="10" rx="2" fill="rgba(255,215,0,0.4)" transform="rotate(30 25 75)"/>
+                <circle cx="80" cy="80" r="7" fill="rgba(255,255,255,0.3)"/>
+            </svg>
+        </div>
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="ChatGPT Image 3_02_2026, 02_16_56.png" alt="Fresh smoothies" />
+            </div>
+            <h1>Fresh Smoothies on the Go</h1>
+            <p>Find us at festivals and events near you</p>
+            <a href="#locations" class="btn-primary">Find Our Truck</a>
+        </div>
+    </section>
+
+    <!-- House Favourites / Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Festival Favourites</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="tropicalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#FF8C00;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#FF6347;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="150" y="50" width="100" height="200" rx="10" fill="url(#tropicalGrad)" opacity="0.9"/>
+                            <rect x="155" y="55" width="90" height="190" rx="8" fill="none" stroke="#fff" stroke-width="2" opacity="0.3"/>
+                            <line x1="200" y1="30" x2="200" y2="100" stroke="#4ECDC4" stroke-width="8" stroke-linecap="round"/>
+                            <circle cx="120" cy="80" r="15" fill="#FFD700"/>
+                            <circle cx="280" cy="100" r="12" fill="#FF8C00"/>
+                            <circle cx="110" cy="150" r="10" fill="#FF6347"/>
+                            <path d="M 280 180 L 290 170 L 295 180 L 290 190 Z" fill="#FFD700"/>
+                        </svg>
+                    </div>
+                    <h3>Tropical Paradise</h3>
+                    <p>Mango, Pineapple, Banana, Coconut Milk, Fresh Mint, Chia Seeds, Honey</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="greenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#90EE90;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#32CD32;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="150" y="50" width="100" height="200" rx="10" fill="url(#greenGrad)" opacity="0.9"/>
+                            <rect x="155" y="55" width="90" height="190" rx="8" fill="none" stroke="#fff" stroke-width="2" opacity="0.3"/>
+                            <line x1="200" y1="30" x2="200" y2="100" stroke="#4ECDC4" stroke-width="8" stroke-linecap="round"/>
+                            <path d="M 100 100 Q 110 90 120 100 Q 110 110 100 100" fill="#32CD32"/>
+                            <path d="M 280 120 Q 290 110 300 120 Q 290 130 280 120" fill="#228B22"/>
+                            <path d="M 110 180 Q 120 170 130 180 Q 120 190 110 180" fill="#90EE90"/>
+                        </svg>
+                    </div>
+                    <h3>Green Energy</h3>
+                    <p>Spinach, Kale, Green Apple, Cucumber, Lime, Ginger, Spirulina, Coconut Water</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="berryGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#DC143C;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#8B0000;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="150" y="50" width="100" height="200" rx="10" fill="url(#berryGrad)" opacity="0.9"/>
+                            <rect x="155" y="55" width="90" height="190" rx="8" fill="none" stroke="#fff" stroke-width="2" opacity="0.3"/>
+                            <line x1="200" y1="30" x2="200" y2="100" stroke="#4ECDC4" stroke-width="8" stroke-linecap="round"/>
+                            <circle cx="110" cy="80" r="12" fill="#DC143C"/>
+                            <circle cx="290" cy="100" r="10" fill="#FF69B4"/>
+                            <circle cx="105" cy="150" r="11" fill="#8B0000"/>
+                            <circle cx="285" cy="180" r="9" fill="#DC143C"/>
+                        </svg>
+                    </div>
+                    <h3>Berry Blast</h3>
+                    <p>Strawberries, Blueberries, Raspberries, Blackberries, Greek Yogurt, Acai, Granola</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="sunsetGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#FF8C00;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#FF4500;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="150" y="50" width="100" height="200" rx="10" fill="url(#sunsetGrad)" opacity="0.9"/>
+                            <rect x="155" y="55" width="90" height="190" rx="8" fill="none" stroke="#fff" stroke-width="2" opacity="0.3"/>
+                            <line x1="200" y1="30" x2="200" y2="100" stroke="#4ECDC4" stroke-width="8" stroke-linecap="round"/>
+                            <circle cx="110" cy="80" r="15" fill="#FF8C00"/>
+                            <circle cx="290" cy="100" r="12" fill="#FFD700"/>
+                            <path d="M 105 150 L 115 145 L 120 155 L 110 160 Z" fill="#FF4500"/>
+                        </svg>
+                    </div>
+                    <h3>Sunset Glow</h3>
+                    <p>Peach, Orange, Carrot, Turmeric, Ginger, Lemon, Agave, Ice</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#9370DB;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#8B008B;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#4B0082;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="150" y="50" width="100" height="200" rx="10" fill="url(#purpleGrad)" opacity="0.9"/>
+                            <rect x="155" y="55" width="90" height="190" rx="8" fill="none" stroke="#fff" stroke-width="2" opacity="0.3"/>
+                            <line x1="200" y1="30" x2="200" y2="100" stroke="#4ECDC4" stroke-width="8" stroke-linecap="round"/>
+                            <circle cx="110" cy="80" r="13" fill="#8B008B"/>
+                            <circle cx="290" cy="100" r="11" fill="#9370DB"/>
+                            <circle cx="105" cy="150" r="10" fill="#4B0082"/>
+                            <circle cx="285" cy="180" r="12" fill="#8B008B"/>
+                        </svg>
+                    </div>
+                    <h3>Purple Power</h3>
+                    <p>Blueberries, Blackberries, Banana, Beetroot, Almond Milk, Vanilla, Cacao Nibs</p>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="proteinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#654321;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#3E2723;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="150" y="50" width="100" height="200" rx="10" fill="url(#proteinGrad)" opacity="0.9"/>
+                            <rect x="155" y="55" width="90" height="190" rx="8" fill="none" stroke="#fff" stroke-width="2" opacity="0.3"/>
+                            <line x1="200" y1="30" x2="200" y2="100" stroke="#4ECDC4" stroke-width="8" stroke-linecap="round"/>
+                            <ellipse cx="110" cy="80" rx="12" ry="8" fill="#8B4513" transform="rotate(45 110 80)"/>
+                            <ellipse cx="290" cy="100" rx="10" ry="7" fill="#654321" transform="rotate(-30 290 100)"/>
+                            <ellipse cx="105" cy="150" rx="11" ry="7" fill="#8B4513" transform="rotate(60 105 150)"/>
+                        </svg>
+                    </div>
+                    <h3>Protein Punch</h3>
+                    <p>Banana, Peanut Butter, Chocolate Protein, Oats, Almond Milk, Dates, Cinnamon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loyalty Program Section -->
+    <section id="loyalty" class="loyalty-section">
+        <div class="loyalty-decorations">
+            <svg class="decoration decoration-4" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <!-- Music Note -->
+                <circle cx="60" cy="80" r="25" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
+                <path d="M 60 105 L 60 140 L 100 140" stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="120" cy="100" r="20" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
+                <path d="M 120 120 L 120 150" stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+            <svg class="decoration decoration-5" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+                <!-- Star -->
+                <path d="M 75 20 L 85 50 L 115 50 L 90 70 L 100 100 L 75 85 L 50 100 L 60 70 L 35 50 L 65 50 Z" 
+                      fill="rgba(255,255,255,0.25)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            </svg>
+            <svg class="decoration decoration-6" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <!-- Smoothie Cup -->
+                <rect x="60" y="40" width="60" height="100" rx="5" fill="rgba(255,255,255,0.2)"/>
+                <rect x="65" y="45" width="50" height="90" rx="3" fill="rgba(78,205,196,0.3)"/>
+                <line x1="90" y1="20" x2="90" y2="40" stroke="rgba(255,255,255,0.3)" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="70" cy="70" r="8" fill="rgba(255,255,255,0.3)"/>
+                <circle cx="110" cy="90" r="6" fill="rgba(255,255,255,0.3)"/>
+            </svg>
+            <svg class="decoration decoration-9" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+                <!-- Festival Banner -->
+                <path d="M 20 60 Q 40 40 60 60 Q 80 80 100 60 Q 120 40 140 60" 
+                      stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none"/>
+                <line x1="20" y1="60" x2="20" y2="100" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                <line x1="140" y1="60" x2="140" y2="100" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                <circle cx="40" cy="50" r="5" fill="rgba(255,255,255,0.3)"/>
+                <circle cx="80" cy="45" r="5" fill="rgba(255,255,255,0.3)"/>
+                <circle cx="120" cy="50" r="5" fill="rgba(255,255,255,0.3)"/>
+            </svg>
+            <svg class="decoration decoration-10" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+                <!-- Speaker/Sound -->
+                <rect x="30" y="50" width="20" height="40" rx="3" fill="rgba(255,255,255,0.2)"/>
+                <path d="M 50 60 Q 70 50 90 60 Q 110 70 90 80 Q 70 90 50 80 Z" 
+                      fill="rgba(255,255,255,0.25)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                <line x1="95" y1="65" x2="110" y2="55" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+                <line x1="95" y1="75" x2="110" y2="85" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="loyalty-content">
+                <h2>Join the Smoothie Squad</h2>
+                <p>Order from our food truck with special offers. Get a free smoothie for every 10 purchases and many other benefits.</p>
+                <a href="#loyalty-signup" class="btn-primary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Truck Your Festival Section -->
+    <section class="truck-section">
+        <div class="container">
+            <h2 class="section-title">Our Truck, Your Festival</h2>
+            <div class="truck-content">
+                <p>We bring fresh, healthy smoothies directly to your favorite festivals and events. Find us at music festivals, food markets, and community gatherings throughout the season.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- More About Section -->
+    <section class="about-preview">
+        <div class="container">
+            <h2 class="section-title">More About Smoothie Truck</h2>
+            <div class="about-grid">
+                <div class="about-card" id="culture">
+                    <h3>Culture</h3>
+                    <p>Our evolution from the first truck to today, our mission and the values we believe in.</p>
+                    <a href="about.html#culture" class="btn-link">Learn More</a>
+                </div>
+                <div class="about-card" id="impact">
+                    <h3>Impact</h3>
+                    <p>Our commitment to improving our impact on the environment and our community.</p>
+                    <a href="about.html#impact" class="btn-link">Learn More</a>
+                </div>
+                <div class="about-card" id="careers">
+                    <h3>Careers</h3>
+                    <p>An international team of young, passionate talents excited about fresh, healthy living.</p>
+                    <a href="about.html#careers" class="btn-link">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Our Locations</h4>
+                    <p>Find us at festivals and events across the country</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="menu.html">All Smoothies</a></li>
+                        <li><a href="catering.html">Catering</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="about.html#culture">Culture</a></li>
+                        <li><a href="about.html#impact">Impact</a></li>
+                        <li><a href="about.html#careers">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>squad@smoothietruck.com</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email" required>
+                    <label class="checkbox-label">
+                        <input type="checkbox" required>
+                        <span>I consent to information about personal data processing.</span>
+                    </label>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024, <strong>Smoothie Truck.</strong> All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
